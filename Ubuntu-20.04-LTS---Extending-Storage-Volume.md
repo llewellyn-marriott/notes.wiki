@@ -24,7 +24,7 @@ But I couldn't get it to work without a reboot
 The partition you want to extend should be sda3 and should be at the end of the drive. If it is not, you are in trouble.
 We can't actually "extend" the partition, so instead we just delete this current one *not delete the data* and make a new one that starts at the same place on the disk.
 
-`
+```
 sudo fdisk /dev/sda
 
 Command (m for help): p
@@ -64,7 +64,7 @@ Device       Start       End   Sectors Size Type
 
 Command (m for help): w
 The partition table has been altered!
-`
+```
 
 Reboot or run partprobe
 
