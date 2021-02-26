@@ -119,6 +119,20 @@ sudo lvscan
   ACTIVE            '/dev/ubuntu-vg/ubuntu-lv' [<83.00 GiB] inherit
 ```
 
+# Filesystem
+Extend the filesystem
+
+```
+sudo resize2fs /dev/ubuntu-vg/ubuntu-lv
+```
+
+Verify
+```
+df -h
+```
+
+Finally done!
+
 References:
 * https://askubuntu.com/questions/24027/how-can-i-resize-an-ext-root-partition-at-runtime
 * https://www.thegeekdiary.com/centos-rhel-how-to-extend-physical-volume-in-lvm-by-extending-the-disk-partition-used/
