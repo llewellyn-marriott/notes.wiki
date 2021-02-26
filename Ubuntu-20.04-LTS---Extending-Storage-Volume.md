@@ -7,16 +7,16 @@ We must now make the guest machine realise there is more space on the storage dr
 Restart the guest machine, I have not yet found a way to get the drive rescan to work without a reboot.
 You are meant to be able to use something like this:
 
-`
+```
 sudo apt-get install scsitools
 sudo rescan-scsi-bus
-`
+```
 
 Or this:
 
-`
+```
 echo "- - -" > /sys/class/scsi_host/host2/scan
-`
+```
 
 But I couldn't get it to work without a reboot
 
@@ -73,20 +73,20 @@ Reboot or run partprobe
 ### Extend the Physical Volume
 Take a look at the physical volume and you should see some free PE
 
-`
+```
 pvdisplay /dev/sda3
-`
+```
 
 Resize it
 
-`
+```
 pvresize /dev/sda3
-`
+```
 
 ### Extend the Virtual Volume
 Find the name
 
-`
+```
 sudo lvdisplay
   --- Logical volume ---
   LV Path                /dev/ubuntu-vg/ubuntu-lv
@@ -104,20 +104,20 @@ sudo lvdisplay
   Read ahead sectors     auto
   - currently set to     256
   Block device           253:0
-`
+```
 
 Extend it
 
-`
+```
 sudo lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
-`
+```
 
 Verify new size
 
-`
+```
 sudo lvscan
   ACTIVE            '/dev/ubuntu-vg/ubuntu-lv' [<83.00 GiB] inherit
-`
+```
 
 References:
 * https://askubuntu.com/questions/24027/how-can-i-resize-an-ext-root-partition-at-runtime
