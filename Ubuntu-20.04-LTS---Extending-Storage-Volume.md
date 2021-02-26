@@ -133,6 +133,7 @@ df -h
 
 Finally done!
 
-References:
+Credits:
 * https://askubuntu.com/questions/24027/how-can-i-resize-an-ext-root-partition-at-runtime
 * https://www.thegeekdiary.com/centos-rhel-how-to-extend-physical-volume-in-lvm-by-extending-the-disk-partition-used/
+* https://networklessons.com/uncategorized/extend-lvm-partition
