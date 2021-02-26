@@ -6,14 +6,18 @@ We must now make the guest machine realise there is more space on the storage dr
 ## Rescan SCSI
 Restart the guest machine, I have not yet found a way to get the drive rescan to work without a reboot.
 You are meant to be able to use something like this:
+
 `
 sudo apt-get install scsitools
 sudo rescan-scsi-bus
 `
+
 Or this:
+
 `
 echo "- - -" > /sys/class/scsi_host/host2/scan
 `
+
 But I couldn't get it to work without a reboot
 
 ## Extend the partition
@@ -21,7 +25,7 @@ The partition you want to extend should be sda3 and should be at the end of the 
 We can't actually "extend" the partition, so instead we just delete this current one *not delete the data* and make a new one that starts at the same place on the disk.
 
 `
-$ sudo fdisk /dev/sda
+sudo fdisk /dev/sda
 
 Command (m for help): p
 
@@ -68,16 +72,20 @@ Reboot or run partprobe
 
 ### Extend the Physical Volume
 Take a look at the physical volume and you should see some free PE
+
 `
 pvdisplay /dev/sda3
 `
+
 Resize it
+
 `
 pvresize /dev/sda3
 `
 
 ### Extend the Virtual Volume
 Find the name
+
 `
 sudo lvdisplay
   --- Logical volume ---
@@ -88,7 +96,7 @@ sudo lvdisplay
   LV Write Access        read/write
   LV Creation host, time ubuntu-server, 2021-02-23 07:11:37 +0000
   LV Status              available
-  # open                 1
+  open                 1
   LV Size                <67.00 GiB
   Current LE             17151
   Segments               1
@@ -97,11 +105,15 @@ sudo lvdisplay
   - currently set to     256
   Block device           253:0
 `
+
 Extend it
+
 `
 sudo lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
 `
+
 Verify new size
+
 `
 sudo lvscan
   ACTIVE            '/dev/ubuntu-vg/ubuntu-lv' [<83.00 GiB] inherit
