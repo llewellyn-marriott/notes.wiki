@@ -12,7 +12,7 @@ sudo rescan-scsi-bus
 `
 Or this:
 `
-# echo "- - -" > /sys/class/scsi_host/host2/scan
+echo "- - -" > /sys/class/scsi_host/host2/scan
 `
 But I couldn't get it to work without a reboot
 
