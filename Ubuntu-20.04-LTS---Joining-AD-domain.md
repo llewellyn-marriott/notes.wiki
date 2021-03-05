@@ -43,7 +43,29 @@ Change to
 ```
 use_fully_qualified_names = False
 ```
-Then restart the sssd service
+
+# Add to sudoers based on domain group
+```
+sudo vi /etc/sudoers.d/activedirectory
+```
+Set contents to
+```
+%Local\ Admin\ Group\ -\ servername@ad.local       ALL=(ALL) ALL
+```
+Spaces must be escaped with a backslash
+
+# Limit logins
+First, deny all users
+```
+sudo realm deny --all
+```
+Then add the group you want to allow
+```
+sudo realm permit "Local Admin Group - WWHSNHISRVAPP26@wwhs.local"
+```
+
+# After changes
+Restart the sssd service
 ```
 systemctl restart sssd
 ```
@@ -52,6 +74,8 @@ systemctl restart sssd
 ```
 su - llewellyn@ad.local
 ```
+
+
 
 # Credits
 * https://www.server-world.info/en/note?os=Ubuntu_20.04&p=realmd
