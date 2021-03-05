@@ -53,5 +53,5 @@ systemctl restart sssd
 su - llewellyn@ad.local
 ```
 
-# Sources
+# Credits
 * https://www.server-world.info/en/note?os=Ubuntu_20.04&p=realmd
