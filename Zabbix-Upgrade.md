@@ -20,8 +20,14 @@ Editor monitor config
 vi /srv/zabbix-docker/zabbix-tools/config.json
 ```
 
-# Dump old database
-
+# Copy database
+Dump on old box
 ```
+systemctl stop zabbix-server
 mysqldump -u root -p zabbix > ~/2import.sql
+```
+
+Copy to new
+```
+scp 2import.sql llewellyn@10.1.1.1:~
 ```
