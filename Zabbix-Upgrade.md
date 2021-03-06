@@ -31,3 +31,18 @@ Copy to new
 ```
 scp 2import.sql llewellyn@10.1.1.1:~
 ```
+Move into init folder
+```
+mv ~/2import.sql /srv/zabbix-docker/zabbix-mariadb/init/
+```
+
+# Start containers
+```
+docker-compose up -d
+```
+
+Check progress with
+```
+docker ps
+docker logs -f containerid
+```
