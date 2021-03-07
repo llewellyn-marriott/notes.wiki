@@ -46,3 +46,9 @@ Check progress with
 docker ps
 docker logs -f containerid
 ```
+
+# Change IP
+```
+vi /etc/netplan/00-installer-config.yaml
+netplan apply
+```
