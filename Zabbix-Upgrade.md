@@ -19,6 +19,11 @@ Editor monitor config
 ```
 vi /srv/zabbix-docker/zabbix-tools/config.json
 ```
+Pull Zabbix Tools (Monitor, Lockouts etc) submodules
+```
+/srv/zabbix-docker/zabbix-tools
+git submodule update --init
+```
 
 # Copy database
 Dump on old box
