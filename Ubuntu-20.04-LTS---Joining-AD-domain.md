@@ -61,7 +61,7 @@ sudo realm deny --all
 ```
 Then add the group you want to allow
 ```
-sudo realm permit "Local Admin Group - WWHSNHISRVAPP26@wwhs.local"
+sudo realm permit "Local Admin Group - servername@ad.local"
 ```
 
 # After changes
