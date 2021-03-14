@@ -29,8 +29,9 @@ git submodule update --init
 Dump on old box
 ```
 systemctl stop zabbix-server
-mysqldump -u root -p zabbix > ~/2import.sql
+mysqldump -u zabbix -p zabbix > ~/2import.sql
 ```
+Note that the "zabbix" after the "-p" here is the database, not the password. You will be prompted to enter the password.
 
 Copy to new
 ```
