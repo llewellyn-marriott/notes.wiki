@@ -17,7 +17,7 @@ Enter the password for the user.
 
 You can verify the connection by looking up a user or object.
 ```
-id it.llewellyn@wwhs.local
+id it.llewellyn@rnh.local
 ```
 
 Example output:
@@ -50,7 +50,7 @@ sudo vi /etc/sudoers.d/activedirectory
 ```
 Set contents to
 ```
-%Local\ Admin\ Group\ -\ servername@ad.local       ALL=(ALL) ALL
+%Local\ Admin\ Group\ -\ servername       ALL=(ALL) ALL
 ```
 Spaces must be escaped with a backslash
 
