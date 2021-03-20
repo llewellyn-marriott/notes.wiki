@@ -21,7 +21,7 @@ vi /srv/zabbix-docker/zabbix-tools/config.json
 ```
 Pull Zabbix Tools (Monitor, Lockouts etc) submodules
 ```
-/srv/zabbix-docker/zabbix-tools
+cd /srv/zabbix-docker/zabbix-tools
 git submodule update --init
 ```
 
