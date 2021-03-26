@@ -17,7 +17,7 @@ Enter the password for the user.
 
 You can verify the connection by looking up a user or object.
 ```
-id it.llewellyn@rnh.local
+id llewellyn@domain.local
 ```
 
 Example output:
