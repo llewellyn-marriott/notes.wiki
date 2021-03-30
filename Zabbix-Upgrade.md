@@ -17,6 +17,7 @@ vi .env
 ```
 Editor monitor config
 ```
+cp /srv/zabbix-docker/zabbix-tools/config-example.json /srv/zabbix-docker/zabbix-tools/config.json
 vi /srv/zabbix-docker/zabbix-tools/config.json
 ```
 Pull Zabbix Tools (Monitor, Lockouts etc) submodules
