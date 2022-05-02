@@ -1,4 +1,4 @@
-`
+```
 # Importing all of Microsoft.Graph takes a long time, only import what we need
 Import-Module Microsoft.Graph.Authentication
 Select-MgProfile -Name "beta"
@@ -160,4 +160,4 @@ $report | ft *
 # Expiration_Admin_Eligibility
 # Expiration_EndUser_Assignment
 
-`
+```
