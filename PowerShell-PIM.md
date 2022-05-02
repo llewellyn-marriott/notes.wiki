@@ -1,4 +1,5 @@
-`# Importing all of Microsoft.Graph takes a long time, only import what we need
+`
+# Importing all of Microsoft.Graph takes a long time, only import what we need
 Import-Module Microsoft.Graph.Authentication
 Select-MgProfile -Name "beta"
 Import-Module Microsoft.Graph.Identity.SignIns
