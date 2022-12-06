@@ -48,7 +48,7 @@ Now on to the issues I experienced, and the things that disappointed me.
     * I feel like schedules should just have a "run now" button that fires off an execution with the same parameters.
 
 ## Sandbox
-* I think it is fair for one to expect that running one Runbook would not affect the execution of others. Then you should read this https://learn.microsoft.com/en-us/azure/automation/automation-runbook-execution#jobs
+* I think it is fair for one to expect that running one Runbook would not affect the execution of others. But that doesn't seem to be the case: https://learn.microsoft.com/en-us/azure/automation/automation-runbook-execution#jobs
     > Jobs running in the same sandbox process can affect each other. One example is running the Disconnect-AzAccount cmdlet. Execution of this cmdlet disconnects each runbook job in the shared sandbox process. For an example of working with this scenario, see Prevent concurrent jobs.
 * This is especially true for when you are running jobs that use Az modules, make sure you disable Az context auto saving. https://learn.microsoft.com/en-us/azure/automation/manage-runbooks#prevent-concurrent-jobs
 ```powershell
