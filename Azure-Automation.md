@@ -38,7 +38,7 @@ Now on to the issues I experienced, and the things that disappointed me.
 * I feel like it is trivial to allow for more granularity here.
 
 ## Disaster recovery
-* If you want to make sure your AA tasks still run if a DC does down, the official MS method is to have a copy of the AAA resource and sub-resources in another region that you must manually maintain.
+* If you want to make sure your AA tasks still run if a region goes down, the official MS method is to have a copy of the AAA resource and sub-resources in another region that you must manually maintain.
 * I feel like there should be an option to automatically replicate these resources. This is so painful, especially if you are using credentials and certificates store in the AAA.
 
 ## Runbooks with parameters
