@@ -146,8 +146,8 @@ You are meant to be able to associate a VM to an AAA with an ARM template.
 * I wanted to execute Runbooks under a Group Managed Service Account (gMSA) to access network resources
     * Changing the service log-on account is not supported
     * The recommended method from MS is:
-        * Create a Runbook use as a bootstrap
-        * This Runbook should download the PowerShell (from another Runbook resource)
+        * Create a Runbook to use as a bootstrap
+        * This Runbook should download the actual PowerShell script (from another Runbook resource)
         * The bootstrap runbook should execute psexec to execute the Runbook under the gMSA context
 
 ### Run As Accounts with certificate authentication
